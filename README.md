@@ -57,7 +57,7 @@ ECO346-A3-FA24-BED-100/
 
 ### 1.5 World Map of 2023 Remittances (Equal Earth)
 
-![Personal Remittances Received (% of GDP), 2023 — Equal Earth](figures/q1_remittances_2023_equal_earth.svg)
+![Personal Remittances Received (% of GDP), 2023 — Equal Earth]q1_remittances_2023_equal_earth.svg)
 
 ---
 
